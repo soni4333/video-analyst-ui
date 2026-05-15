@@ -1,0 +1,25 @@
+{
+  "manifest_version": 3,
+  "name": "Video Analyst AI",
+  "version": "1.0",
+
+  "permissions": [
+    "sidePanel"
+  ],
+
+  "host_permissions": [
+    "http://localhost:8000/*"
+  ],
+
+  "side_panel": {
+    "default_path": "index.html"
+  },
+
+  "background": {
+    "service_worker": "background.js"
+  },
+
+  "action": {
+    "default_title": "Video Analyst AI"
+  }
+}
